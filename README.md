@@ -236,7 +236,7 @@ p.note { display: none; }
 
 
 <h2><span class="yellow">機材ちゃんとして撮るとこうなるらしい・・・</span></h2>
-    <h2><p class="topicpath"><a href="https://x.com/man_ten_bo_shi/status/2136071729755967634?5F=QFRfrkXQLz2qVJJfFmM&s=20" target="_blank"><img src="20261225_00021.png" alt="サンプル画像" class="responsive-media"></a></p></h2>
+<a href="20261225_00021.png" target="_blank"><img src="20261225_00021.png" alt="サンプル画像" class="responsive-media"></a>
 
 
 
